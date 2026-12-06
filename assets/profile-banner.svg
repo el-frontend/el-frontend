@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Carlos Chao Cortes — ElFrontend</title>
+  <desc id="desc">Software architect, full-stack engineer and technical leader. Building products, AI agents and developer tools.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#292a30" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#101114"/>
+      <stop offset="1" stop-color="#101114" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" rx="20" fill="#101114"/>
+  <svg x="900" y="1" width="379" height="358" viewBox="0 0 379 358" overflow="hidden">
+    <rect width="379" height="358" fill="url(#grid)"/>
+    <rect width="379" height="358" fill="url(#fade)"/>
+  </svg>
+  <rect x="1" y="1" width="1278" height="358" rx="19" fill="none" stroke="#373940" stroke-width="2"/>
+  <rect x="0" y="56" width="7" height="248" rx="3.5" fill="#ff8738"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="64" y="62" fill="#ff8738" font-size="21" font-weight="700" letter-spacing="4">ELFRONTEND / ENGINEERING</text>
+    <text x="64" y="304" fill="#b8bbc4" font-size="20">10+ YEARS IN SOFTWARE ENGINEERING</text>
+  </g>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="60" y="143" fill="#f7f7f8" font-size="64" font-weight="750" letter-spacing="-2">Carlos Chao Cortes</text>
+    <text x="64" y="195" fill="#f0f0f2" font-size="28" font-weight="600">Software Architect · Full Stack Engineer · Tech Lead</text>
+    <text x="64" y="241" fill="#c1c4cd" font-size="25">Building products, AI agents and developer tools.</text>
+  </g>
+  <path d="M64 268H855" stroke="#373940" stroke-width="1.5"/>
+  <g transform="translate(976 82)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="238" height="196" rx="18" stroke="#373940" stroke-width="2" fill="#181a20"/>
+    <path d="M1 36H237" stroke="#373940" stroke-width="2"/>
+    <circle cx="20" cy="18" r="4" fill="#ff8738"/>
+    <circle cx="35" cy="18" r="4" fill="#555964"/>
+    <circle cx="50" cy="18" r="4" fill="#555964"/>
+    <path d="M77 80L45 112L77 144M161 80L193 112L161 144M131 75L107 149" stroke="#ff8738" stroke-width="9"/>
+    <path d="M20 173H62M72 173H105" stroke="#555964" stroke-width="3"/>
+  </g>
+</svg>
