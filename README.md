@@ -1,12 +1,12 @@
 # Carlos Chao Cortes | ElFrontend
 
+![Carlos Chao Cortes — Software Architect, Full Stack Engineer and Tech Lead](./assets/profile-banner.svg)
+
 **Software Architect · Senior Full Stack Engineer · Technical Leader**
 
 I build software products, AI-powered applications and developer tools. Over 10 years of experience in software engineering, from hands-on development to architecture and team leadership.
 
 [Website](https://elfrontend.com) · [LinkedIn](https://linkedin.com/in/carlos-chao) · [YouTube](https://youtube.com/@ElFrontend)
-
-![Carlos Chao — ElFrontend](./assets/banner.png)
 
 ## Selected projects
 
