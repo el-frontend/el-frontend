@@ -1,50 +1,55 @@
-# 💻 Welcome to Carlos Chao's GitHub! 🌟  
+# Carlos Chao Cortes | ElFrontend
 
-![Carlos Chao's GitHub Banner](./assets/banner.png) 
+**Software Architect · Senior Full Stack Engineer · Technical Leader**
 
-Hi there! 👋 I’m **Carlos Chao**, a passionate **Web Developer**, **UI Designer**, and **Senior Frontend Developer**.  
+I build software products, AI-powered applications and developer tools. Over 10 years of experience in software engineering, from hands-on development to architecture and team leadership.
 
-🎓 **Education**: Computer Engineer from the University of Informatics Sciences, 🇨🇺.  
-💼 **Current Role**: Software Developer and Technical Leader.  
-🌱 **Learning Focus**: Generative AI, Frontend Optimization, and ReactJS.  
+[Website](https://elfrontend.com) · [LinkedIn](https://linkedin.com/in/carlos-chao) · [YouTube](https://youtube.com/@ElFrontend)
 
----
+![Carlos Chao — ElFrontend](./assets/banner.png)
 
-## 🚀 **Technologies I Work With**  
-- 🌐 **Frontend**: ReactJS, VueJS, Next.js, Astro  
-- 🎨 **UI Design**: MUI, TailwindUI, Ant Design, Shadcn/UI, Figma  
-- 🐍 **Backend**: Python, NodeJS
-- 🧪 **Testing**: Cypress, Playwright  
-- 📚 **Tools**: Vercel, AWS, Drizzle ORM .....  
+## Selected projects
 
----
+| Project | What it demonstrates |
+| --- | --- |
+| [Frontbot](https://github.com/el-frontend/frontbot) | Native macOS AI agent workspace with local persistence, scheduled tasks, configurable agents and human approval. SwiftUI, TypeScript, Claude Agent SDK and SQLite. |
+| [Video Wizard](https://github.com/elfrontend-org/video-wizard) | Local video editing studio with versioned projects, background rendering, CLI and MCP workflows. Next.js, Python, PostgreSQL and Remotion. |
+| [Talento Cubano](https://github.com/el-frontend/cuba-has-great-professionals) · [Live product](https://talento.elfrontend.com/) | Community talent platform with professional profiles, company workflows and reviewed hiring references. React Router, Hono and Cloudflare Workers, D1 and R2. |
+| [ElFrontend](https://github.com/el-frontend/elfrontend-page) | Developer education and personal website built with Next.js, React and TypeScript. |
+| [Frontend Toolkit](https://github.com/el-frontend/frontend-toolkit) | Interactive TypeScript CLI for scaffolding frontend projects. |
 
-## 📌 **Pinned Projects**  
+## Product engineering and leadership
 
-### [CalendAI](https://github.com/el-frontend/calendai)
-> **An AI-powered calendar app** to schedule and generate content seamlessly.  
-Technologies: Next.js, ReactJS, Vercel AI SDK  
+- **PaHoy** — Co-founder, building a platform connecting customers with service providers.
+- **Erden** — Co-founder and CTO, building software products and AI-powered systems.
+- **Synclat** — Worked on a music synchronization and licensing platform with AI-assisted discovery.
 
-### [React Hooks Store](https://github.com/el-frontend/react-hooks-store-starter)
-> This template provides a minimal setup to get stater to work with React Hooks and Context API and create a scallable stores for your application..  
-Technologies: ReactJS  
+My focus is on making architectural decisions explicit, building maintainable systems, improving engineering workflows and mentoring developers.
 
-### [Frontend Toolkit](https://github.com/el-frontend/frontend-toolkit)
-> Frontend-toolkit is a command-line tool designed to simplify the creation and configuration of frontend applications.  
-Technologies: NodeJS  
+## Technical expertise
 
----
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, SQL |
+| Frontend | React, Next.js, React Router, Vue, Tailwind CSS |
+| Backend | Node.js, Hono, FastAPI |
+| Data | PostgreSQL, SQLite, Drizzle ORM |
+| Infrastructure | Cloudflare, Docker, GCP, AWS |
+| AI engineering | LLM integration, AI agents, MCP, Vercel AI SDK |
+| Engineering quality | Playwright, Vitest, CI/CD, system design |
 
-## 📈 **GitHub Stats**  
-![Carlos's GitHub Stats](https://github-readme-stats.vercel.app/api?username=el-frontend&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=el-frontend&layout=compact&theme=radical)  
+## Developer education
 
----
+I am the creator of [ElFrontend](https://elfrontend.com), a community where I share courses, technical articles and videos with Spanish-speaking developers.
 
-## 🌟 **Let's Connect!**  
-- 💼 [LinkedIn](https://linkedin.com/in/carlos-chao)  
-- 🖥️ [Website](https://youtube.com/@ElFrontend)  
-- 📺 [YouTube - ElFrontend](https://youtube.com/@ElFrontend)  
-- 🎮 [Twitch - ElFrontend](https://twitch.tv/elfrontend)  
+I hold a Computer Engineering degree from the University of Informatics Sciences (UCI), Cuba.
 
-Feel free to explore my repositories, contribute, or just drop by to say hi! 🚀  
+- [Educational videos and courses](https://youtube.com/@ElFrontend)
+- [Technical articles and personal website](https://elfrontend.com)
+- [Selected React learning material](https://github.com/el-frontend/five-ways-to-fetch-in-react)
+
+## Work with me
+
+Based in Cuba. Open to remote software engineering roles, technical leadership, contracts and consulting.
+
+Get in touch on [LinkedIn](https://linkedin.com/in/carlos-chao).
